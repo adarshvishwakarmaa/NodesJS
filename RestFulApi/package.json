@@ -1,0 +1,19 @@
+{
+  "name": "restfulapi",
+  "version": "1.0.0",
+  "description": "Simple REST API using Node.js and Express",
+  "main": "restFullApiCrud.js",
+  "type": "module",
+  "scripts": {
+    "start": "node restFullApiCrud.js",
+    "dev": "nodemon restFullApiCrud.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}

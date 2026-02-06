@@ -1,0 +1,29 @@
+[
+    {
+        "id":1,
+        "name":"Adarsh",
+        "dob":"12 nov",
+        "location":"Malad"
+    },
+    {
+        "id":2,
+        "name":"kurnl",
+        "dob":"12 feb",
+        "location":"bandra"
+    },
+    {
+        "id":3,
+        "name":"Sharya",
+        "dob":"12 april",
+        "location":"dahisar"
+    },
+    {
+        "id":4,
+        "name":"Roman",
+        "dob":"15 dec",
+        "location":"goregoan"
+    }
+    
+    
+
+]
